@@ -1,0 +1,18 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+            http://www.springframework.org/schema/beans/spring-beans.xsd
+            http://www.springframework.org/schema/context
+            http://www.springframework.org/schema/context/spring-context-3.0.xsd">
+            
+            
+            <bean class="springBoot.Animal" id="animal" scope="prototype">
+           <!--  <property name="legs" value="4"></property>
+            <property name="name" value="dog"></property>
+            <property name="color" value="yellow"></property> -->
+            <constructor-arg name="legs" value="4"></constructor-arg>
+            <constructor-arg name="name" value="dog"></constructor-arg>
+            <constructor-arg name="color" value="pruple"></constructor-arg>
+            </bean>
+</beans>
